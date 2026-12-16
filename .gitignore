@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv*/
+*.pcap
+*.tar.gz
+*.csv.gz
+.env

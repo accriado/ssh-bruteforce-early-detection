@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usa este trabajo, cítelo así. Cite también la fuente de los datos (Mikuláš et al., 2026)."
+title: "Detección temprana de ataques de fuerza bruta SSH con capacidad de generalización entre entornos honeypot"
+type: software
+authors:
+  - family-names: "Campodónico Criado"
+    given-names: "Anthony"
+    affiliation: "Universidad Nacional Mayor de San Marcos, Maestría en Inteligencia Artificial"
+date-released: 2026-12-16
+license: MIT
