@@ -3,5 +3,4 @@ __pycache__/
 .venv*/
 *.pcap
 *.tar.gz
-*.csv.gz
 .env

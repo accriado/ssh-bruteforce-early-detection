@@ -17,17 +17,19 @@ Los detectores de fuerza bruta SSH suelen entrenarse con un conjunto público do
 Detalle, tablas y figuras en [`docs/RESULTADOS.md`](docs/RESULTADOS.md). Los resultados adversos se reportan con la misma extensión que los favorables.
 
 ## El conjunto de datos
-`ssh_early_pairs_v2`: cada fila es un par **dirección IP–honeypot** con al menos tres sesiones; los atributos describen sus tres primeras sesiones y la etiqueta indica si acumuló 20 o más intentos fallidos después. Ficha completa, diccionario de columnas y limitaciones: [`docs/FICHA_DE_DATOS_ssh_early_pairs_v2.md`](docs/FICHA_DE_DATOS_ssh_early_pairs_v2.md). Dónde descargarlo: [`dataset/README.md`](dataset/README.md).
+`ssh_early_pairs_v2`: cada fila es un par **dirección IP–honeypot** con al menos tres sesiones; los atributos describen sus tres primeras sesiones y la etiqueta indica si acumuló 20 o más intentos fallidos después. El archivo está en [`dataset/`](dataset/README.md). Ficha completa, diccionario de columnas y limitaciones: [`docs/FICHA_DE_DATOS_ssh_early_pairs_v2.md`](docs/FICHA_DE_DATOS_ssh_early_pairs_v2.md).
 
 ## Contenido del repositorio
 | Carpeta | Qué hay |
 |---|---|
 | `docs/` | Resultados, metodología, ficha de datos y figuras |
-| `dataset/` | Cómo obtener el archivo y comprobar su integridad |
-| `code/` | Extractor de atributos de flujo, etiquetado y scripts de evaluación del laboratorio |
+| `dataset/` | El conjunto derivado `ssh_early_pairs_v2.csv.gz` (33 MB), su suma de verificación y su validación |
+| `results/` | Protocolo y resultados de la confirmación entre honeypots (salidas originales) |
+| `lab/data/` | Conjunto multi-herramienta del laboratorio (flujos y episodios) y flujos de Cowrie usados como prueba externa |
+| `code/` | Scripts del conjunto derivado (`code/dataset_v2/`) y del laboratorio (extractor, etiquetado, evaluación) |
 
 ## Qué no incluye
-Capturas de red (PCAP), credenciales, datos crudos de CSE-CIC-IDS2018 (públicos, de CIC) ni los registros originales de los honeypots (públicos, de Mikuláš et al., 2026). Los scripts de `code/` necesitan esos datos y la estructura de carpetas del proyecto original; se publican para que el procedimiento pueda inspeccionarse, no como un paquete que se ejecuta de un solo paso.
+Capturas de red (PCAP), credenciales, los registros originales de los honeypots (públicos, 38 millones de sesiones, de Mikuláš et al., 2026) ni los datos crudos de CSE-CIC-IDS2018 (públicos, de CIC). Para reconstruir el conjunto derivado desde cero hay que descargar el archivo de sesiones de Zenodo y seguir `code/dataset_v2/`. Los scripts del laboratorio en `code/` necesitan además la estructura de carpetas del proyecto original; se publican para inspeccionar el procedimiento.
 
 ## Cómo citar
 Consulte `CITATION.cff`. Si usa el conjunto de datos, cite también la fuente:

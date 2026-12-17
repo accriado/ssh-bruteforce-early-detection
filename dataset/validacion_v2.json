@@ -1,0 +1,40 @@
+{
+ "esquema": "ok",
+ "cifras_tesis": "ok",
+ "positivos_%": {
+  "todos": 40.8,
+  "dev": 37.1,
+  "conf": 42.0,
+  "unseen": 27.2
+ },
+ "auc_unseen": 0.8919,
+ "deteccion": 0.736,
+ "alertas": 0.144,
+ "gravedad_etiqueta_ip_no_vistas": {
+  ">=10 fallos": {
+   "positivos_%": 35.1,
+   "auc": 0.904,
+   "deteccion_%": 76.9,
+   "alertas_%": 14.3
+  },
+  ">=20 fallos": {
+   "positivos_%": 27.2,
+   "auc": 0.892,
+   "deteccion_%": 73.6,
+   "alertas_%": 14.4
+  },
+  ">=50 fallos": {
+   "positivos_%": 8.7,
+   "auc": 0.835,
+   "deteccion_%": 42.1,
+   "alertas_%": 1.1
+  },
+  ">=100 fallos": {
+   "positivos_%": 7.2,
+   "auc": 0.933,
+   "deteccion_%": 48.2,
+   "alertas_%": 1.4
+  }
+ },
+ "sha256": "31ffa443dcc3033febe2664884b10c79c4dcb748e8bb5405b8fee6a9501cc6e8"
+}

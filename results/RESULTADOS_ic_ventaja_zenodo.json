@@ -1,0 +1,21 @@
+{
+ "n_pares": 25745,
+ "n_honeypots": 124,
+ "B": 1000,
+ "auc_rf": 0.8919,
+ "auc_base": 0.6912,
+ "ventaja": 0.2007,
+ "ic_rf": [
+  0.879,
+  0.9045
+ ],
+ "ic_base": [
+  0.6644,
+  0.7156
+ ],
+ "ic_ventaja": [
+  0.1798,
+  0.2254
+ ],
+ "prop_ventaja_positiva": 1.0
+}
