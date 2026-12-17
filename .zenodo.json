@@ -1,0 +1,21 @@
+{
+  "title": "ssh_early_pairs_v2: conjunto de datos etiquetado por comportamiento futuro para la detección temprana de fuerza bruta SSH entre honeypots Cowrie, con protocolo, código y resultados",
+  "upload_type": "dataset",
+  "description": "<p>Conjunto de datos derivado de 38,1 millones de sesiones de 160 honeypots Cowrie (Mikuláš et al., 2026): 657.820 pares dirección IP–honeypot con al menos tres sesiones, con 11 atributos del pasado y una etiqueta de comportamiento futuro (20 o más intentos fallidos después de la tercera sesión). Incluye el protocolo de validación entre honeypots, el código, el conjunto multi-herramienta del laboratorio y los resultados de la tesis de maestría <em>Construcción y validación de un conjunto de datos etiquetado para la detección temprana de ataques de fuerza bruta SSH con capacidad de generalización entre entornos honeypot</em> (Universidad Nacional Mayor de San Marcos).</p><p>Resultado principal: AUC 0,892 (IC 95 %: 0,879 a 0,904) con direcciones IP no vistas en 124 honeypots de confirmación, frente a 0,691 de la línea base; no alcanza el umbral del protocolo (AUC ≥ 0,90 y pérdida &lt; 0,05). Los identificadores están anonimizados.</p>",
+  "creators": [
+    {
+      "name": "Campodónico Criado, Anthony",
+      "affiliation": "Universidad Nacional Mayor de San Marcos"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "spa",
+  "keywords": ["SSH", "brute force", "honeypot", "Cowrie", "early detection", "dataset", "fuerza bruta"],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21260400",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}
