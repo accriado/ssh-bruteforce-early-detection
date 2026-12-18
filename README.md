@@ -32,6 +32,8 @@ Detalle, tablas y figuras en [`docs/RESULTADOS.md`](docs/RESULTADOS.md). Los res
 Capturas de red (PCAP), credenciales, los registros originales de los honeypots (públicos, 38 millones de sesiones, de Mikuláš et al., 2026) ni los datos crudos de CSE-CIC-IDS2018 (públicos, de CIC). Para reconstruir el conjunto derivado desde cero hay que descargar el archivo de sesiones de Zenodo y seguir `code/dataset_v2/`. Los scripts del laboratorio en `code/` necesitan además la estructura de carpetas del proyecto original; se publican para inspeccionar el procedimiento.
 
 ## Cómo citar
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25362903.svg)](https://doi.org/10.5281/zenodo.25362903)
+
 Consulte `CITATION.cff`. Si usa el conjunto de datos, cite también la fuente:
 Mikuláš, M., Krajčík, P., Helebrandt, P., & Kotuliak, I. (2026). *Deployment of 160 Cowrie SSH honeypot instances across four distinct configurations* [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.21260400
 
